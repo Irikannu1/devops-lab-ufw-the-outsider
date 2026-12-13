@@ -6,6 +6,9 @@
 | **Cost** | free |
 | **You need** | Your Ubuntu environment (WSL or OrbStack machine) with sudo |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -28,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=f0c1653d" width="300" alt="Five open doors on a server, four closed by a firewall"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=a2064ee0" width="300" alt="Five open doors on a server, four closed by a firewall"></p>
 
 Friday, 16:30. The security team scanned the Clippy server from the internet and found five open doors: the website (fine), an admin shell, PostgreSQL, the Redis cache and a metrics endpoint. There is no firewall at all. You fix it from the inside while watching from the outside, because a rule you have not tested from the attacker's side is only a hope.
 
